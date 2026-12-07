@@ -27,7 +27,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
           package_json_file: dispatch/package.json
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.node-version }}
           cache: pnpm
@@ -59,7 +59,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
           package_json_file: dispatch/package.json
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '24'
           cache: pnpm
@@ -100,7 +100,7 @@ jobs:
       # writes the .npmrc that `npm publish` reads. Dropping it would leave the
       # interaction between pnpm's install and npm's publish config untested.
       - name: Setup Node
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: "24"
           registry-url: "https://registry.npmjs.org"
