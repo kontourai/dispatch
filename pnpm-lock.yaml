@@ -13,7 +13,7 @@ importers:
     dependencies:
       '@kontourai/relay':
         specifier: 0.8.0
-        version: 0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.8.0(zod@4.6.7))
+        version: 0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.17.0(zod@4.6.7))
     devDependencies:
       '@ai-sdk/provider':
         specifier: ^4.0.33
@@ -25,11 +25,11 @@ importers:
         specifier: ^0.8.0
         version: 0.8.1
       '@kontourai/flow-agents':
-        specifier: 11.2.0
-        version: 11.2.0(@ai-sdk/provider@4.0.39)(@kontourai/bearing@0.4.0)(typescript@7.0.2)(zod@4.6.7)
+        specifier: 11.2.1
+        version: 11.2.1(@ai-sdk/provider@4.0.39)(@kontourai/bearing@0.4.0)(typescript@7.0.2)(zod@4.6.7)
       '@kontourai/veritas':
-        specifier: 1.12.2
-        version: 1.12.2(@kontourai/survey@8.4.0(typescript@7.0.2))(zod@4.6.7)
+        specifier: 1.12.3
+        version: 1.12.3(@kontourai/survey@9.0.0(typescript@7.0.2))(zod@4.6.7)
       '@types/json-schema':
         specifier: ^7.0.15
         version: 7.0.15
@@ -46,8 +46,8 @@ packages:
     resolution: {integrity: sha512-jRvAhvW23+TeMGVCME2WGejP/TjzyDg7TplUep3t8HcEYnC2/8zqhCy9RRrjjVs1ljcygABZ8pQ21MbCRdF01w==}
     engines: {node: '>=22'}
 
-  '@anthropic-ai/sdk@1.8.0':
-    resolution: {integrity: sha512-yDOArk2+Qpd/djEKmZjrv7JZ+pn5iBHARJ9PAdvfhGf4H5wNqTgY/2K0/yDKdQdm8G8hrNQchMlBAHpPK7yBfg==}
+  '@anthropic-ai/sdk@1.17.0':
+    resolution: {integrity: sha512-5rVmx+2NYKv1UBMyG0kmPsG3IBcxeynpXfQexIZYiWeZZRsE2fP0/S9LQy/yCJ97yVkyj4r3sAheQ0WQHd8NjQ==}
     hasBin: true
     peerDependencies:
       zod: ^3.25.0 || ^4.0.0
@@ -265,8 +265,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@kontourai/flow-agents@11.2.0':
-    resolution: {integrity: sha512-RuNFCqGVMF8+51sGriPKFqDCFnKlbGevVMNAdFHgbjT5AJry3woM4J9Dh1uVfZSUqSJaJy00dIN4zkWm9u1mTw==}
+  '@kontourai/flow-agents@11.2.1':
+    resolution: {integrity: sha512-sh9Bt0V6C1eOCcds2SlvRRhchn5URrTjjz7pcgW4s1LtJEiJaLefSUyKx5V5YH54QmhSpcl6oawUqHuDmCVHjg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -308,25 +308,10 @@ packages:
       '@anthropic-ai/sdk':
         optional: true
 
-  '@kontourai/surface@2.14.0':
-    resolution: {integrity: sha512-OiSOUHStjZvfWJe1nXXm3vfbgUvkc3Dc3THqTXbMK70wjKAHfDgz06TwBLeRp3oNJKEIh9xNDYCFT+TqQ7EYrQ==}
-    engines: {node: '>=22'}
-    hasBin: true
-
   '@kontourai/surface@6.3.0':
     resolution: {integrity: sha512-sWejbO0KRVuoCqn5mX6qGfJae4ovbN1ivWToq6sdUeWIhL0dl65tMD/CbIlwiEaBQ1/611RK6eFvEVJffgcuJw==}
     engines: {node: '>=22'}
     hasBin: true
-
-  '@kontourai/survey@8.4.0':
-    resolution: {integrity: sha512-ziY5IbQGw1TSLiLqv7GTxDTdd8PdssKZOQW/iHBLLnTJwSYi9gXuOq3No9hs+e1uOU37ZI+fnZtswXYUDS0HIQ==}
-    engines: {node: '>=22'}
-    hasBin: true
-    peerDependencies:
-      typescript: '>=5.0.0'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
 
   '@kontourai/survey@9.0.0':
     resolution: {integrity: sha512-Ao3wgabAhxfEcdjE+/FcmN+Y2w7OIA8+EZOh5s188ajVaFDwEExLzNhhEOtS9lIuJzY2+k5efTk0AHBh5sSyNQ==}
@@ -363,22 +348,18 @@ packages:
       typescript:
         optional: true
 
-  '@kontourai/veritas@1.12.2':
-    resolution: {integrity: sha512-YSI4xCCib8bK8QQaX9uUHEDyBtMzKFGaF7pSzAxJaWd2V0rLaeKRSaw47b06+ju73c5Mb4Uy7ZN/hJMBXr1fVg==}
+  '@kontourai/veritas@1.12.3':
+    resolution: {integrity: sha512-FwGqnR0xso3M4JG3JpvPw1wAhb6uLl9BEHh4OkpDHcMOn8VgAPTt7DvoL0wgaIzbAVEIsXlZZ2ohSgzNqZEcwA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
-      '@kontourai/survey': '>=8.2.0 <9'
+      '@kontourai/survey': '>=8.2.0 <10'
     peerDependenciesMeta:
       '@kontourai/survey':
         optional: true
 
   '@mixmark-io/domino@2.2.0':
     resolution: {integrity: sha512-Y28PR25bHXUg88kCV7nivXrP2Nj2RueZ3/l/jdx6J9f8J4nsEGcgX0Qe6lt7Pa+J79+kPiJU3LguR6O/6zrLOw==}
-
-  '@modelcontextprotocol/core@2.0.0':
-    resolution: {integrity: sha512-pJCEwGG7Lfr/+PQp9ZTwKXNeO5wzbfKL7H3MYpCorM4oFBoQrdjnBgEoqG+RjhsvS1FKrDbKux+M1HhlnGWqcA==}
-    engines: {node: '>=20'}
 
   '@modelcontextprotocol/core@2.4.0':
     resolution: {integrity: sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q==}
@@ -393,10 +374,6 @@ packages:
     peerDependenciesMeta:
       '@cfworker/json-schema':
         optional: true
-
-  '@modelcontextprotocol/server@2.0.0':
-    resolution: {integrity: sha512-YhHWdHfpFMQfd0prsEnxKeS3Qz3ytIGmsS0sth4KDjnacIT7hxk6hXHkJ9KysxlkvTM+WZAtQbbcUhdoP4Hvtw==}
-    engines: {node: '>=20'}
 
   '@modelcontextprotocol/server@2.4.0':
     resolution: {integrity: sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q==}
@@ -1216,9 +1193,6 @@ packages:
     peerDependencies:
       zod: ^3.25.28 || ^4
 
-  zod@4.4.3:
-    resolution: {integrity: sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ==}
-
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
@@ -1228,7 +1202,7 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
 
-  '@anthropic-ai/sdk@1.8.0(zod@4.6.7)':
+  '@anthropic-ai/sdk@1.17.0(zod@4.6.7)':
     dependencies:
       '@opentelemetry/api': 1.10.0
       json-schema-to-ts: 3.1.1
@@ -1355,9 +1329,9 @@ snapshots:
     transitivePeerDependencies:
       - playwright
 
-  '@kontourai/dispatch@0.8.1(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.8.0(zod@4.6.7))(@kontourai/bearing@0.4.0)(@kontourai/datum@0.8.1)':
+  '@kontourai/dispatch@0.8.1(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.17.0(zod@4.6.7))(@kontourai/bearing@0.4.0)(@kontourai/datum@0.8.1)':
     dependencies:
-      '@kontourai/relay': 0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.8.0(zod@4.6.7))
+      '@kontourai/relay': 0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.17.0(zod@4.6.7))
     optionalDependencies:
       '@ai-sdk/provider': 4.0.39
       '@kontourai/bearing': 0.4.0
@@ -1371,22 +1345,22 @@ snapshots:
       commander: 15.1.0
       zod: 4.6.7
 
-  '@kontourai/flow-agents@11.2.0(@ai-sdk/provider@4.0.39)(@kontourai/bearing@0.4.0)(typescript@7.0.2)(zod@4.6.7)':
+  '@kontourai/flow-agents@11.2.1(@ai-sdk/provider@4.0.39)(@kontourai/bearing@0.4.0)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
       '@kontourai/conduit': 0.8.0
       '@kontourai/datum': 0.8.1
-      '@kontourai/dispatch': 0.8.1(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.8.0(zod@4.6.7))(@kontourai/bearing@0.4.0)(@kontourai/datum@0.8.1)
+      '@kontourai/dispatch': 0.8.1(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.17.0(zod@4.6.7))(@kontourai/bearing@0.4.0)(@kontourai/datum@0.8.1)
       '@kontourai/ferry': 0.8.0
       '@kontourai/flow': 6.0.0
-      '@kontourai/relay': 0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.8.0(zod@4.6.7))
+      '@kontourai/relay': 0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.17.0(zod@4.6.7))
       '@kontourai/surface': 6.3.0
       '@kontourai/surface-knowledge': '@kontourai/surface@6.3.0'
       '@kontourai/survey': 9.0.0(typescript@7.0.2)
       '@kontourai/thread': 0.7.0
-      '@kontourai/traverse': 5.0.3(@anthropic-ai/sdk@1.8.0(zod@4.6.7))(@kontourai/relay@0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.8.0(zod@4.6.7)))(typescript@7.0.2)
+      '@kontourai/traverse': 5.0.3(@anthropic-ai/sdk@1.17.0(zod@4.6.7))(@kontourai/relay@0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.17.0(zod@4.6.7)))(typescript@7.0.2)
       esbuild: 0.28.2
     optionalDependencies:
-      '@anthropic-ai/sdk': 1.8.0(zod@4.6.7)
+      '@anthropic-ai/sdk': 1.17.0(zod@4.6.7)
       neo4j-driver: 6.3.2
     transitivePeerDependencies:
       - '@ai-sdk/provider'
@@ -1416,20 +1390,11 @@ snapshots:
 
   '@kontourai/plumb@0.2.0': {}
 
-  '@kontourai/relay@0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.8.0(zod@4.6.7))':
+  '@kontourai/relay@0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.17.0(zod@4.6.7))':
     dependencies:
       '@ai-sdk/provider': 4.0.39
     optionalDependencies:
-      '@anthropic-ai/sdk': 1.8.0(zod@4.6.7)
-
-  '@kontourai/surface@2.14.0':
-    optionalDependencies:
-      '@sigstore/sign': 5.0.0
-      '@sigstore/verify': 4.1.2
-    transitivePeerDependencies:
-      - kerberos
-      - supports-color
-    optional: true
+      '@anthropic-ai/sdk': 1.17.0(zod@4.6.7)
 
   '@kontourai/surface@6.3.0':
     optionalDependencies:
@@ -1439,18 +1404,6 @@ snapshots:
     transitivePeerDependencies:
       - kerberos
       - supports-color
-
-  '@kontourai/survey@8.4.0(typescript@7.0.2)':
-    dependencies:
-      '@kontourai/surface': 2.14.0
-      '@modelcontextprotocol/server': 2.0.0
-      zod: 4.4.3
-    optionalDependencies:
-      typescript: 7.0.2
-    transitivePeerDependencies:
-      - kerberos
-      - supports-color
-    optional: true
 
   '@kontourai/survey@9.0.0(typescript@7.0.2)':
     dependencies:
@@ -1467,20 +1420,20 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@kontourai/traverse@5.0.3(@anthropic-ai/sdk@1.8.0(zod@4.6.7))(@kontourai/relay@0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.8.0(zod@4.6.7)))(typescript@7.0.2)':
+  '@kontourai/traverse@5.0.3(@anthropic-ai/sdk@1.17.0(zod@4.6.7))(@kontourai/relay@0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.17.0(zod@4.6.7)))(typescript@7.0.2)':
     dependencies:
       '@kontourai/forage': 1.0.2
       linkedom: 0.18.15
       turndown: 7.2.5
     optionalDependencies:
-      '@anthropic-ai/sdk': 1.8.0(zod@4.6.7)
-      '@kontourai/relay': 0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.8.0(zod@4.6.7))
+      '@anthropic-ai/sdk': 1.17.0(zod@4.6.7)
+      '@kontourai/relay': 0.8.0(@ai-sdk/provider@4.0.39)(@anthropic-ai/sdk@1.17.0(zod@4.6.7))
       typescript: 7.0.2
     transitivePeerDependencies:
       - canvas
       - playwright
 
-  '@kontourai/veritas@1.12.2(@kontourai/survey@8.4.0(typescript@7.0.2))(zod@4.6.7)':
+  '@kontourai/veritas@1.12.3(@kontourai/survey@9.0.0(typescript@7.0.2))(zod@4.6.7)':
     dependencies:
       '@kontourai/plumb': 0.2.0
       '@kontourai/surface': 6.3.0
@@ -1491,7 +1444,7 @@ snapshots:
       hachure: 0.18.0
       picomatch: 4.0.5
     optionalDependencies:
-      '@kontourai/survey': 8.4.0(typescript@7.0.2)
+      '@kontourai/survey': 9.0.0(typescript@7.0.2)
     transitivePeerDependencies:
       - '@cfworker/json-schema'
       - kerberos
@@ -1499,11 +1452,6 @@ snapshots:
       - zod
 
   '@mixmark-io/domino@2.2.0': {}
-
-  '@modelcontextprotocol/core@2.0.0':
-    dependencies:
-      zod: 4.6.7
-    optional: true
 
   '@modelcontextprotocol/core@2.4.0':
     dependencies:
@@ -1530,12 +1478,6 @@ snapshots:
       zod-to-json-schema: 3.25.2(zod@4.6.7)
     transitivePeerDependencies:
       - supports-color
-
-  '@modelcontextprotocol/server@2.0.0':
-    dependencies:
-      '@modelcontextprotocol/core': 2.0.0
-      zod: 4.6.7
-    optional: true
 
   '@modelcontextprotocol/server@2.4.0':
     dependencies:
@@ -2426,8 +2368,5 @@ snapshots:
   zod-to-json-schema@3.25.2(zod@4.6.7):
     dependencies:
       zod: 4.6.7
-
-  zod@4.4.3:
-    optional: true
 
   zod@4.6.7: {}
